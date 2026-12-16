@@ -1,0 +1,10 @@
+{
+  // имя проекта в Cloudflare
+  "name": "pumas-site",
+  // версия среды выполнения Cloudflare
+  "compatibility_date": "2026-12-01",
+  // раздавать готовые файлы из папки public
+  "assets": {
+    "directory": "./public"
+  }
+}
